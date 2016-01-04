@@ -1,0 +1,1 @@
+Add information on setting-up/capabilities/functionality of Visual Studio 2015 plug-in for GitHub
